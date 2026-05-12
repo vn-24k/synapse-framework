@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.env
+
+# Banco de Dados e Logs (Dados sensíveis/locais)
+*.db
+storage/logs/
+storage/memory/
+
+# Arquivos de Teste Temporários
+teste_direto.py
+executar_agora.py
+ver_logica.py
+check_foundation.py
+test_brain.py
+test_team.py
+
+# Sistema
+.DS_Store
